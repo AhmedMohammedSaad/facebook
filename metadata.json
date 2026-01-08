@@ -1,0 +1,5 @@
+{
+  "name": "Al-Muhaffiz AI Agent",
+  "description": "An intelligent agent for managing content, generating images, and scheduling posts for the Al-Muhaffiz Quran application using Gemini AI.",
+  "requestFramePermissions": []
+}
